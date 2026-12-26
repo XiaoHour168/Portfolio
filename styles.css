@@ -516,3 +516,42 @@ h2{
   height: 42px;
   background: repeating-linear-gradient(to bottom, #d1dcd4 0 5px, transparent 5px 11px);
 } */
+.project-type{
+  color: #b6f36a;
+  font:  9px "DM Mono", monospace;
+  letter-spacing: 0.1em;
+  margin-bottom: 13px;
+}
+.project-info h3{
+  font-size: 25px;
+  letter-spacing: -0.04em;
+  margin-bottom: 12px;
+}
+.project-info >p:not(.project-type){
+  color: #929ba5;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 440px;
+}
+.tag-list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 20px 0;
+}
+.tag-list span{
+  border: 1px solid #252c34;
+  color: #aab3bb;
+  padding: 4px 3px;
+  border-radius: 3px;
+  font: 9px "DM Mono", monospace;
+}
+.project-link{
+  font-size: 12px;
+  font-weight: 800;
+  transition: color 0.2s;
+}
+.project-link span{
+  color: #b6f36a;
+  margin-left: 7px;
+}
