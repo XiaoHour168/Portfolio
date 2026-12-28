@@ -178,7 +178,7 @@ h1{
   transform: translateY(-3px);
   box-shadow:  0 10px 30px rgba(182, 243, 106, 0.12);
 }
-.button-pramary{
+.button-primary{
   background: #b6f36a;
   color: #10170b;
 }
@@ -368,7 +368,7 @@ h2{
   border-top: 1px solid #252c34;
   border-left: 1px solid #252c34;
 }
-.skil-card{
+.skill-card{
   min-height: 240px;
   padding: 23px;
   border-right: 1px solid #252c34;
@@ -376,7 +376,7 @@ h2{
   position: relative;
   transition: background 0.25s, transform 0.25s;
 }
-.skil-card:hover{
+.skill-card:hover{
   background: #11151a;
   transform: translateY(-5px);
 }
@@ -388,11 +388,11 @@ h2{
   font: 700 27px "DM Mono", monospace;
   margin: 25px 0 20px;
 }
-.skil-card h3{
+.skill-card h3{
   font-size: 17px;
   margin-bottom: 7px;
 }
-.skil-card p{
+.skill-card p{
   font-size: 12px;
   color: #929ba5;
   line-height: 1.7;
@@ -554,4 +554,77 @@ h2{
 .project-link span{
   color: #b6f36a;
   margin-left: 7px;
+}
+.contact-section{
+  background: #11171b;
+  border-block: 1px solid #252c34;
+  padding: 100px 0;
+}
+.contact-inner{
+  text-align: center;
+}
+.contact-inner .eyebrow{
+  margin-bottom: 18px;
+}
+.contact-inner h2{
+  font-size: clamp(43px, 6vw, 68px);
+  margin-bottom: 20px;
+}
+.contact-inner > p:not(.eyebrow){
+  color: #929ba5;
+  font-size: 13px;
+  margin-bottom: 28px;
+}
+.social-links{
+  display: flex;
+  justify-content: center;
+  gap: 27px;
+  margin-top: 48px;
+}
+.social-links a{
+  color: #929ba5;
+  font: 10px "DM Mono", monospace;
+  transition: color 0.2s;
+}
+.social-links a:hover{
+  color: #b6f36a;
+}
+.footer{
+  min-height: 95px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.footer p,
+.back-top{
+  color: #737e88;
+  font: 9px "DM Mono", monospace;
+  margin: 0;
+  line-height: 20px;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+.reveal{
+  opacity: 1;
+  transform: translateY(0);
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(1.5deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(1.5deg);
+  }
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
 }
