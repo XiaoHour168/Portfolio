@@ -604,6 +604,9 @@ h2{
   margin: 0;
   line-height: 20px;
 }
+.back-top:hover{
+  color: #b6f36a;
+}
 .reveal {
   opacity: 0;
   transform: translateY(24px);
@@ -650,7 +653,7 @@ h2{
 }
 @media (max-width: 620px){
   .container{
-    width: min(100% -36px, 1120px);
+    width: min(1120px, calc(100% - 36px));
   }
   .section{
     padding-block: 78px;
@@ -674,7 +677,7 @@ h2{
     align-items: stretch;
     gap: 20px;
   }
-  .nav-links.active{
+  .nav-links.open {
     display: flex;
   }
   .nav-contact{
@@ -709,13 +712,18 @@ h2{
     width: 350px;
     height: 350px;
   }
-  .tag-top{
+  .tag-top {
+    top: 15px;
     right: 0;
-    bottom: 5px;
+    font-size: 10px;
+    padding: 8px 11px;
   }
-  .tag-bottom{
+
+  .tag-bottom {
     left: 0;
     bottom: 5px;
+    font-size: 9px;
+    padding: 7px 10px;
   }
   .scroll-cue{
     bottom: 25px;
